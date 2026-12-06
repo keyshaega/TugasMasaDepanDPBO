@@ -1,4 +1,4 @@
-# Eco Warrior - Forest Protection (versi revisi)
+# Eco Warrior - Forest Protection
 
 Game 2D bertahan hidup selama **5 menit**. Eco Warrior (water blaster) melindungi hutan dari Destroyer (naga merah).
 Java Swing + Java 2D + JDBC MySQL, arsitektur MVP, game loop memakai **Swing Timer** (tanpa thread manual).
